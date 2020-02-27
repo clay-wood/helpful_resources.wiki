@@ -12,5 +12,6 @@ To ensure consistency in customized plots its beneficial to create a "style shee
 *  [Science Plots](https://github.com/garrettj403/SciencePlots) - John Garrett
 
 
-# Jupyter Specifics
-* [Curated list of projects, libraries](https://github.com/markusschanta/awesome-jupyter)
+# Python/Jupyter Specifics
+* [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://www.nature.com/articles/s41592-019-0686-2) - Pauli Virtanen et al., 2020, Nature. 
+* [Curated list of projects, libraries](https://github.com/markusschanta/awesome-jupyter) - Markus Schanta
