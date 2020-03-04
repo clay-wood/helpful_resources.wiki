@@ -1,6 +1,7 @@
 # Tips for scientific plots
 
 * [Color Schemes and Templates](https://personal.sron.nl/~pault/) - Paul Tol
+* [Color Brewer](http://colorbrewer2.org) - Based on the work from Dr. Cynthia Brewer @ PSU
 
 
 ## Plotting Good Practices -Python & Jupyter
