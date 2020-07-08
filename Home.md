@@ -16,3 +16,8 @@ To ensure consistency in customized plots its beneficial to create a "style shee
 # Python/Jupyter Specifics
 * [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://www.nature.com/articles/s41592-019-0686-2) - Pauli Virtanen et al., 2020, Nature. 
 * [Curated list of projects, libraries](https://github.com/markusschanta/awesome-jupyter) - Markus Schanta
+
+
+# Bash Commands
+* [Command-line to documentation](https://explainshell.com/#)
+* [Natural language interpreter to terminal command](http://kirin.cs.washington.edu:8000/)
